@@ -1,0 +1,30 @@
+<mat-card style="max-width: 400px; margin: 50px auto; padding: 20px;">
+  <h2 style="margin-bottom: 20px;">Add New Product</h2>
+
+  <form>
+    <!-- Product Name -->
+    <mat-form-field appearance="fill" style="width: 100%; margin-bottom: 15px;">
+      <mat-label>Product Name</mat-label>
+      <input matInput placeholder="Enter product name" required>
+    </mat-form-field>
+
+    <!-- Product Category -->
+    <mat-form-field appearance="fill" style="width: 100%; margin-bottom: 15px;">
+      <mat-label>Product Category</mat-label>
+      <mat-select required>
+        <mat-option value="electronics">Electronics</mat-option>
+        <mat-option value="clothing">Clothing</mat-option>
+        <mat-option value="accessories">Accessories</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <!-- Price -->
+    <mat-form-field appearance="fill" style="width: 100%; margin-bottom: 15px;">
+      <mat-label>Price</mat-label>
+      <input matInput type="number" placeholder="Enter price" required>
+    </mat-form-field>
+
+    <!-- Submit Button -->
+    <button mat-raised-button color="primary" style="width: 100%;">Add Product</button>
+  </form>
+</mat-card>

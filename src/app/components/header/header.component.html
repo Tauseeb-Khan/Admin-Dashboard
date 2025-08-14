@@ -1,0 +1,17 @@
+<mat-toolbar
+class="bg-blue-500!">
+  <button mat-flat-button class="text-white!" 
+  (click)="sideBarButtonClick()">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span class="text-white">Admin Dashboard</span>
+  <span class="example-spacer"></span>
+  <button matIconButton class="text-white!" [matMenuTriggerFor]="menu">
+    <mat-icon>people</mat-icon>
+  </button>
+  <mat-menu #menu="matMenu">
+  <button mat-menu-item routerLink="/login">logout</button>
+  <button mat-menu-item routerLink="/setting">Settings</button>
+</mat-menu>
+</mat-toolbar>
+
